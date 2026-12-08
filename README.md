@@ -36,4 +36,4 @@ Final Score: 80 / 100
 
 Do you want to play again? (y/n): n
 
-Thanks for playing! Good luck with your submission.
+Thanks for playing! Wish you Good luck.
